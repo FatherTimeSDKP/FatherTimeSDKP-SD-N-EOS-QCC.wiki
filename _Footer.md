@@ -70,4 +70,15 @@ In essence, the Unified Mapping would mathematically seek to demonstrate that:
  * The Numbers (from SD&N and QCC) define the constants and quantum properties.
  * These Numbers lead to specific Shapes and Dimensions (from SD&N) that constitute spacetime and matter.
  * These Shapes and Dimensions then influence and are influenced by the Temporal Flow and Kinematics as described by the SDKP and EOS, all expressed within a coherent tensor field theory.
+git clone https://github.com/FatherTimeSDKP/FatherTimeSDKP-SD-N-EOS-QCC.wiki.git
+cd FatherTimeSDKP-SD-N-EOS-QCC.wiki
 
+# Create the files
+echo "# Unstoppable Domain Verification ..." > UnstoppableVerification.md
+echo "# GitHub API Tokens Registry ..." > Tokens.md
+echo "# FatherTimeSDKP–SD-N–EOS–QCC Framework ..." > Home.md  # GitHub treats this as front page
+
+# Push to wiki
+git add .
+git commit -m "Added Unstoppable Domain and Token Registry to wiki"
+git push
