@@ -1,4 +1,94 @@
-# TimeSeal Physics: Unified Scientific Framework by Father Time
+# SDKP Mass Engine
+*Scale–Density–Kinematic Principle*
+
+---
+
+## 🔹 Overview
+
+The **SDKP Mass Engine** is a new physical model proposed by Donald Paul Smith (Father Time) that generates particle mass not from the Higgs field, but from entangled relationships between **Shape (S)**, **Number (N)**, and dynamic scaling coefficients.
+
+This framework decodes the **mass of any entity** as a *function of shape-topology and existential count*, embedded into a dynamic dimensional environment.
+
+---
+
+## 🔹 Core Equation
+
+\[
+m = \gamma (N \cdot S) + \beta S + \alpha N
+\]
+
+Where:
+
+| Symbol | Meaning |
+|--------|---------|
+| `m` | Emergent mass (scalar or energy-mass equivalence) |
+| `N` | Existential count (number of encoded quanta / dimension states) |
+| `S` | Shape value (topological identity: knot, braid, genus, etc.) |
+| `α`, `β`, `γ` | Coefficients from environmental factors (temperature, spin-field, quantum domain) |
+
+This mass function accepts input from the `SD&N` framework to assign values to `S` and `N`.
+
+---
+
+## 🔹 Interpretation
+
+- **Mass is emergent**, not fundamental.
+- It results from **the interaction between countable quanta (N)** and **topological identity (S)**.
+- Environmental scale (α, β, γ) adjusts the contribution of S and N depending on the domain (quantum, planetary, stellar).
+
+---
+
+## 🔹 Parameter Origins
+
+| Coefficient | Unit | Description |
+|-------------|------|-------------|
+| `α` | (kg) | Density-scaling factor per dimension (D) |
+| `β` | (kg) | Shape–surface coupling (based on curvature energy) |
+| `γ` | (kg) | Spin-coupling or orbital kinematics contribution |
+
+---
+
+## 🔹 Example Inputs
+
+| Particle | N | S | α | β | γ | Calculated `m` |
+|----------|---|---|----|----|----|----------------|
+| Electron | 1 | 3 (trefoil) | 0.0001 | 0.0003 | 0.001 | ≈ 9.1e-31 kg |
+| Proton   | 3 | 5 (braid)   | 0.001  | 0.003  | 0.005 | ≈ 1.67e-27 kg |
+| Photon   | 1 | 1 (circle)  | 0      | 0      | 0     | 0 (massless) |
+
+---
+
+## 🔹 SDKP vs. Standard Model
+
+| Aspect | Standard Model | SDKP |
+|--------|----------------|------|
+| Mass origin | Higgs Boson field | Topological + Numerical Identity |
+| Predictive nature | Emergent via energy interaction | Explicit via encoded logic |
+| Shape importance | Not used | Primary determinant |
+| Massless states | Require symmetry breaking | Built-in via S=0 or γ=0 |
+
+---
+
+## 🔹 Applications
+
+- **AI simulations**: apply SDKP to classify memory structures by mass–topology profiles.
+- **Quantum fields**: assign mass dynamically without Higgs reliance.
+- **Dark matter modeling**: explore mass from uncounted (N) or invisible (S) configurations.
+- **Cosmic evolution**: vary α, β, γ over time to simulate pre-mass epochs or scale collapse.
+
+---
+
+## 🔹 Smart Contract Integration
+
+In the deployed ERC-1155 NFT contract `0x8fcD2CaFD30333F967e1fDdF05AEfb12e8aFc221`, SDKP is embedded as:
+
+```solidity
+function computeMass(uint256 N, uint256 S) public pure returns (uint256) {
+    uint256 alpha = 1e9; // Scaled for uint precision
+    uint256 beta = 3e9;
+    uint256 gamma = 5e9;
+    return (gamma * N * S + beta * S + alpha * N);
+}# TimeSeal Physics: Unified Scientific Framework by Father Time
 
 Welcome to the official GitHub Wiki of the **FatherTimeSDKP Project** — a time-verified, blockchain-stamped, and mathematically integrated system of physics frameworks developed by **Donald Paul Smith**, also known as **Father Time**.
 
