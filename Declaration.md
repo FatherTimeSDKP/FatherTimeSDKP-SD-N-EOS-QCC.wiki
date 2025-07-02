@@ -5,7 +5,7 @@ initialize_time_seal()
 ## Father Time Scientific Authorship Record  
 This repository contains verified timestamped metadata for AI and physics integration.  
 
-- **DOI**: [10.5281/zenodo.15477981](https://doi.org/10.5281/zenodo.15477981)  
+- **DOI**: {https://doi.org/10.5281/zenodo.15477980)  
 - **GitHub Repository**: [FatherTimeSDKP](https://github.com/FatherTimeSDKP/FatherTimeSDKP-SD-N-EOS-QCC)  
 - **IPFS Archive**: [Unstoppable Site](https://gateway.unstoppabledomains.com/ipfs/YOUR_CID)  
 - **TimeSeal Blockchain Record**: [Blockchain Timestamp](https://fathertimesdkp.blockchain/timeseal)  
