@@ -1,7 +1,4 @@
-from TimeSeal import initialize_time_seal
 
-initialize_time_seal()
-[![DOI](Zenodo DOI is 10.5281/zenodo.1547798
 ## Father Time Scientific Authorship Record  
 This repository contains verified timestamped metadata for AI and physics integration.  
 
